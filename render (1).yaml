@@ -1,0 +1,13 @@
+# Exported from Render on 2026-02-13T06:25:31Z
+version: "1"
+services:
+- type: web
+  name: manuminhamozao
+  runtime: python
+  repo: https://github.com/jgabrielsouza206/manuminhamozao
+  plan: free
+  region: oregon
+  buildCommand: pip install -r requirements.txt
+  startCommand: gunicorn app:app
+  autoDeployTrigger: commit
+
